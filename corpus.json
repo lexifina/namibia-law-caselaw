@@ -1,0 +1,11 @@
+{
+  "path": "namibia/national/caselaw",
+  "name": "Namibia: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "na/national/caselaw",
+  "coverage": "8,828 judgments of the Supreme Court, the High Court and the Labour Court of Namibia, one file and one commit each, dated the day of judgment",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the judgments are reused under are in LICENSE."
+}
